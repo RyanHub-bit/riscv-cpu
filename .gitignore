@@ -11,3 +11,17 @@
 !.gitignore
 !init.sh
 !AGENTS.md
+
+# Verilator generated files
+npc/obj_dir/
+
+# Common build artifacts
+*.o
+*.a
+*.so
+*.d
+
+# Temporary files
+*.log
+*.tmp
+/npc/obj_dir/

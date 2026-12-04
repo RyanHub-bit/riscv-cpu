@@ -11,3 +11,6 @@
 !README.md
 !AGENTS.md
 build/
+
+# Ignore Verilator generated files
+/obj_dir/
